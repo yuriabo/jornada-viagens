@@ -6,12 +6,26 @@
   background-size: cover;
 }
 
+.hero h2 {
+  padding: 88px 24px;
+  margin: 0px;
+  font-weight: var(--text-weight);
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 @media screen and (min-width: 768px) {
   .hero-img {
     height: 620px;
     background-image: url(../img/hero-tablet.jpg);
     background-repeat: no-repeat;
     background-size: cover;
+  }
+
+  .hero h2 {
+    padding: 88px 60px;
+    margin: 0px;
   }
 }
 
@@ -20,5 +34,17 @@
     background-image: url(../img/hero-desktop.jpg);
     background-repeat: no-repeat;
     background-size: cover;
+  }
+
+  .hero h2 {
+    padding: 88px 120px;
+    margin: 0px;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .hero h2 {
+    padding: 88px 160px;
+    margin: 0px;
   }
 }
