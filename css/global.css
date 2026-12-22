@@ -76,7 +76,7 @@ h1 {
   height: 4px;
   background-color: var(--secondary-color);
   border: none;
-  margin: 16px auto 32px;
+  margin: 16px auto 0;
 }
 
 .content-title {
