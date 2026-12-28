@@ -1,7 +1,17 @@
-.hero-img {
+.hero .hero-img,
+.bottom-hero .hero-img {
   height: 400px;
   width: 100%;
+}
+
+.hero .hero-img {
   background-image: url(../img/hero-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.bottom-hero .hero-img {
+  background-image: url(../img/bottom-hero-mobile.png);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -16,9 +26,16 @@
 }
 
 @media screen and (min-width: 768px) {
-  .hero-img {
+  .hero .hero-img {
     height: 620px;
     background-image: url(../img/hero-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .bottom-hero .hero-img {
+    height: 400px;
+    background-image: url(../img/bottom-hero-tablet.png);
     background-repeat: no-repeat;
     background-size: cover;
   }
@@ -30,8 +47,15 @@
 }
 
 @media screen and (min-width: 1024px) {
-  .hero-img {
+  .hero .hero-img {
     background-image: url(../img/hero-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .bottom-hero .hero-img {
+    height: 600px;
+    background-image: url(../img/bottom-hero-desktop.png);
     background-repeat: no-repeat;
     background-size: cover;
   }
