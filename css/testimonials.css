@@ -22,14 +22,14 @@
   height: 86px;
 }
 
-.testimonial-container article footer .profile-content h4 {
+.testimonial-container article footer .profile-content h3 {
   font-size: 20px;
   line-height: 32px;
   font-weight: var(--title-weight);
   margin: 0 0 8px;
 }
 
-.testimonial-container footer .profile-content .rating .star {
+.testimonial-container article footer .profile-content .rating .star {
   font-size: 32px;
   line-height: 32px;
   color: var(--secondary-color);
