@@ -25,11 +25,42 @@
   text-align: center;
 }
 
-/* PACOTES DE VIAGEM */
-.travel-packages.hero {
+/* PACOTES DE VIAGEM & BLOG*/
+.travel-packages.hero,
+.blog.hero {
   margin-bottom: 88px;
 }
 
+.travel-packages .hero-content,
+.blog .hero-content {
+  padding: 65px 24px;
+}
+
+.travel-packages .hero-content h1,
+.blog .hero-content h1 {
+  font-size: 48px;
+  font-weight: var(--title-weight);
+  color: var(--text-secondary-color);
+}
+
+.travel-packages .hero-content hr,
+.blog .hero-content hr {
+  width: 180px;
+  height: 4px;
+  background-color: var(--secondary-color);
+  border: none;
+  margin: 16px 0 32px;
+}
+
+.travel-packages .hero-content p,
+.blog .hero-content p {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--text-secondary-color);
+  font-weight: var(--text-weight);
+}
+
+/* PACOTES DE VIAGEM */
 .travel-packages .hero-img {
   height: 460px;
   background-image: url(../img/travel-packages/japan-bg-hero-mobile.jpg);
@@ -44,29 +75,12 @@
   background-size: cover;
 }
 
-.travel-packages .hero-content {
-  padding: 65px 24px;
-}
-
-.travel-packages .hero-content h1 {
-  font-size: 48px;
-  font-weight: var(--title-weight);
-  color: var(--text-secondary-color);
-}
-
-.travel-packages .hero-content hr {
-  width: 180px;
-  height: 4px;
-  background-color: var(--secondary-color);
-  border: none;
-  margin: 16px 0 32px;
-}
-
-.travel-packages .hero-content p {
-  font-size: 20px;
-  line-height: 32px;
-  color: var(--text-secondary-color);
-  font-weight: var(--text-weight);
+/* BLOG */
+.blog .hero-img {
+  height: 460px;
+  background-image: url(../img/blog/blog-bg-hero-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 @media screen and (min-width: 768px) {
@@ -89,6 +103,18 @@
     margin: 0px;
   }
 
+  /* PACOTES DE VIAGEM & BLOG */
+  .travel-packages .hero-content,
+  .blog .hero-content {
+    padding: 210px 70px 107px 120px;
+  }
+
+  .travel-packages .hero-content p,
+  .blog .hero-content p {
+    font-size: 32px;
+    line-height: 48px;
+  }
+
   /* PACOTES DE VIAGEM */
   .travel-packages .hero-img {
     height: 620px;
@@ -103,13 +129,11 @@
     background-size: cover;
   }
 
-  .travel-packages .hero-content {
-    padding: 210px 70px 107px 120px;
-  }
-
-  .travel-packages .hero-content p {
-    font-size: 32px;
-    line-height: 48px;
+  /* BLOG */
+  .blog .hero-img {
+    background-image: url(../img/blog/blog-bg-hero-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
   }
 }
 
@@ -132,6 +156,18 @@
     margin: 0px;
   }
 
+  /* PACOTES DE VIAGEM & BLOG */
+  .travel-packages .hero-content,
+  .blog .hero-content {
+    padding: 150px 120px 170px;
+    margin: 0 auto;
+  }
+
+  .travel-packages .hero-content p,
+  .blog .hero-content p {
+    width: 570px;
+  }
+
   /* PACOTES DE VIAGEM */
   .travel-packages .hero-img {
     background-image: url(../img/travel-packages/japan-bg-hero-desktop.jpg);
@@ -146,18 +182,17 @@
     background-size: cover;
   }
 
-  .travel-packages .hero-content {
-    padding: 150px 120px 170px;
-    margin: 0 auto;
-  }
-
-  .travel-packages .hero-content p {
-    width: 570px;
+  /* BLOG */
+  .blog .hero-img {
+    background-image: url(../img/blog/blog-bg-hero-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
   }
 }
 
 @media screen and (min-width: 1440px) {
-  .travel-packages .hero-content {
+  .travel-packages .hero-content,
+  .blog .hero-content {
     width: 1200px;
   }
 }
