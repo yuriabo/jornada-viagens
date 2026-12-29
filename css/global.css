@@ -66,7 +66,7 @@ h1 {
 }
 
 .section-title h2 {
-  font-size: 28px;
+  font-size: 32px;
   font-weight: var(--title-weight);
   margin: 0;
   text-align: center;
@@ -81,6 +81,12 @@ h1 {
 }
 
 .content-title {
+  font-size: 42px;
+  font-weight: var(--title-weight);
+  margin: 0 0 24px;
+}
+
+.content-caption {
   font-size: 28px;
   font-weight: var(--title-weight);
   margin: 0 0 24px;
@@ -109,6 +115,10 @@ h1 {
 @media screen and (min-width: 768px) {
   section {
     width: 648px;
+  }
+
+  .page-title {
+    width: 579px;
   }
 
   .section-title {

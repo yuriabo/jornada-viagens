@@ -8,18 +8,21 @@
 }
 
 .payments .content-container .image-gallery .image.first {
+  height: 254px;
   background-image: url(../img/bag-mobile.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
 .payments .content-container .image-gallery .image.second {
+  height: 254px;
   background-image: url(../img/passport-mobile.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
 .payments .content-container .image-gallery .image.third {
+  height: 182px;
   background-image: url(../img/people-mobile.jpg);
   background-repeat: no-repeat;
   background-size: cover;
@@ -29,7 +32,45 @@
   grid-column: span 2;
 }
 
+/* PACOTES DE VIAGEM */
+.travel-packages.payments .content-container .image-gallery .image.first {
+  height: 254px;
+  background-image: url(../img/travel-packages/temple-japan-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.travel-packages.payments .content-container .image-gallery .image.second {
+  height: 254px;
+  background-image: url(../img/travel-packages/street-at-night-japan-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.travel-packages.payments .content-container .image-gallery .image.third {
+  height: 182px;
+  background-image: url(../img/travel-packages/monk-japan-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.travel-packages.payments
+  .content-container
+  .image-gallery
+  .image.third.colspan-2 {
+  grid-column: span 2;
+}
+
+.travel-packages.payments .button {
+  width: 100%;
+  margin-top: 24px;
+}
+
 @media screen and (min-width: 768px) {
+  .payments .button {
+    display: none;
+  }
+
   .payments .content-container .image-gallery .image.first {
     background-image: url(../img/bag-tablet-desk.jpg);
   }
@@ -40,6 +81,22 @@
 
   .payments .content-container .image-gallery .image.third.colspan-2 {
     background-image: url(../img/people-tablet-desk.jpg);
+  }
+
+  /* PACOTES DE VIAGEM */
+  .travel-packages.payments .content-container .image-gallery .image.first {
+    background-image: url(../img/travel-packages/temple-japan-tablet-desk.jpg);
+  }
+
+  .travel-packages.payments .content-container .image-gallery .image.second {
+    background-image: url(../img/travel-packages/street-at-night-japan-tablet-desk.jpg);
+  }
+
+  .travel-packages.payments
+    .content-container
+    .image-gallery
+    .image.third.colspan-2 {
+    background-image: url(../img/travel-packages/monk-japan-tablet-desk.jpg);
   }
 }
 
