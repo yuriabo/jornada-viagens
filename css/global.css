@@ -98,6 +98,13 @@ h1 {
   line-height: 32px;
 }
 
+.img-caption {
+  font-size: 14px;
+  font-weight: var(--text-weight);
+  line-height: 28px;
+  margin: 8px 0 0;
+}
+
 .button {
   min-width: 280px;
   height: 64px;
@@ -143,5 +150,6 @@ h1 {
 @media screen and (min-width: 1440px) {
   section {
     width: 1200px;
+    margin-bottom: 104px;
   }
 }

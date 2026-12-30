@@ -34,6 +34,25 @@
   width: 100%;
 }
 
+/* BLOG */
+.blog.destinations .item.osaka .img-item {
+  background-image: url(../img/blog/osaka-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.blog.destinations .item.hiroshima .img-item {
+  background-image: url(../img/blog/hiroshima-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.blog.destinations .item.kyoto .img-item {
+  background-image: url(../img/blog/kyoto-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 @media screen and (min-width: 768px) {
   .destinations .item .img-item {
     height: 452px;
@@ -50,6 +69,25 @@
   .destinations .button {
     width: 280px;
   }
+
+  /* BLOG */
+  .blog.destinations .item.osaka .img-item {
+    background-image: url(../img/blog/osaka-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .blog.destinations .item.hiroshima .img-item {
+    background-image: url(../img/blog/hiroshima-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .blog.destinations .item.kyoto .img-item {
+    background-image: url(../img/blog/kyoto-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
 }
 
 @media screen and (min-width: 1440px) {
@@ -62,5 +100,36 @@
 
   .destinations .item {
     width: 588px;
+  }
+
+  /* BLOG */
+  .blog.destinations .destination-items {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .blog.destinations .item {
+    width: 384px;
+  }
+
+  .blog.destinations .item.osaka .img-item {
+    background-image: url(../img/blog/osaka-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .blog.destinations .item.hiroshima .img-item {
+    background-image: url(../img/blog/hiroshima-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .blog.destinations .item.kyoto .img-item {
+    background-image: url(../img/blog/kyoto-desktop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
   }
 }
